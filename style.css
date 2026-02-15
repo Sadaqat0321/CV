@@ -1,0 +1,260 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Left Column Styling */
+.left-column {
+    width: 35%;
+    background-color: #e9f5e9; /* Light green background matching image */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-image-container {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px auto;
+    overflow: hidden;
+    border: 5px solid #fff; /* White border as seen in image */
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.profile-header h2 {
+    font-size: 14px;
+    color: #555;
+    margin-top: 0;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 0 4px;
+    font-weight: bold;
+}
+
+.section {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    font-size: 18px;
+    border-bottom: 2px solid #a4c639; /* Green underline */
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.section p {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.contact-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-section li {
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.contact-section strong {
+    display: block;
+    margin-bottom: 2px;
+}
+
+.contact-section a {
+    color: #333;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+/* Right Column Styling */
+.right-column {
+    width: 65%;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.section-block {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    background-color: #3e5f30; /* Dark green background */
+    color: white;
+    padding: 10px 15px;
+    position: relative;
+    margin-left: -45px; /* Pull into the left column slightly or past padding */
+    margin-right: -30px; /* Stretch to edge */
+    margin-bottom: 20px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Ribbon Triangle Effect */
+.section-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 100%;
+    border-top: 10px solid #2a4020; /* Darker shade for shadow */
+    border-left: 10px solid transparent;
+}
+
+
+.section-title h2 {
+    margin: 0;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* Skills Styling */
+.skills-content {
+    margin-bottom: 20px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.skill-item label {
+    width: 140px;
+    font-weight: bold;
+    color: #555;
+}
+
+.skill-bar-container {
+    flex-grow: 1;
+    background-color: #e0e0e0;
+    height: 15px;
+    border-radius: 3px;
+    margin-right: 10px;
+    position: relative;
+}
+
+.skill-bar {
+    height: 100%;
+    background-color: #a4c639; /* Light green bar color */
+    border-radius: 3px;
+}
+
+.skill-val {
+    font-size: 12px;
+    color: #777;
+    width: 30px;
+    text-align: right;
+}
+
+/* Experience Styling */
+.experience-content h4 {
+    font-size: 15px;
+    margin-bottom: 5px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.experience-content h5 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.experience-content ul {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.experience-content li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    color: #444;
+}
+
+.additional-services {
+    margin-top: 20px;
+}
+
+.additional-services h4 {
+    background-color: transparent;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.additional-services p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Education Styling */
+.education-block .section-title {
+    margin-bottom: 15px;
+}
+
+.education-content p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.education-content {
+    position: relative;
+    padding-left: 20px;
+}
+
+.edu-arrow {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid #a4c639;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+}
